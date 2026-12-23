@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Science World — Научно-познавательный портал</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">SW</span>
+        <span>Science World</span>
+      </a>
+      <button class="burger" id="burgerBtn" aria-label="Меню">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Главная</a></li>
+        <li><a href="articles.html">Открытия</a></li>
+        <li><a href="article.html">Статья номера</a></li>
+        <li><a href="technologies.html">Технологии</a></li>
+        <li><a href="about.html">О проекте</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Исследуем будущее через открытия современной науки</h1>
+        <p>Научно-познавательный портал о космосе, квантовых вычислениях, биотехнологиях и прорывных исследованиях — простым и точным языком.</p>
+        <div class="hero-actions">
+          <a href="articles.html" class="btn btn-primary">Смотреть открытия</a>
+          <a href="technologies.html" class="btn btn-outline">Карта технологий</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <span class="mono" style="color:#38bdf8;">ГЛАВНЫЙ ФОКУС НЕДЕЛИ</span>
+        <h3 style="color:#fff; margin:10px 0;">Термоядерный синтез: новый рекорд удержания плазмы</h3>
+        <p style="font-size:0.92rem; margin-bottom:12px;">Международная группа физиков приблизилась к промышленному получению чистой энергии без углеродного следа.</p>
+        <a href="article.html?id=plasma" class="card-link" style="color:#38bdf8;">Читать разбор исследования →</a>
+
+        <div class="stat-row">
+          <div class="stat-box">
+            <strong class="js-visitor-count">1 280</strong>
+            <span class="mono" style="color:#94a3b8;">посетителей сайта</span>
+          </div>
+          <div class="stat-box">
+            <strong>6</strong>
+            <span class="mono" style="color:#94a3b8;">научных статей</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="mono" style="color:var(--primary);">АКТУАЛЬНЫЕ ПУБЛИКАЦИИ</span>
+          <h2>Главные научные открытия</h2>
+        </div>
+        <a href="articles.html" class="btn btn-outline">Все публикации →</a>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-cover space">
+            <span class="badge">КОСМОС</span>
+            <span class="mono">JWST • 2026</span>
+          </div>
+          <div class="card-body">
+            <h3>Атмосфера экзопланет: новые спектральные данные</h3>
+            <p>Орбитальный телескоп обнаружил сложные органические соединения в атмосфере планеты на расстоянии 120 световых лет.</p>
+            <div class="card-footer">
+              <span class="mono">6 мин чтения</span>
+              <a href="article.html?id=space" class="card-link">Открыть →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover bio">
+            <span class="badge">БИОТЕХ</span>
+            <span class="mono">CRISPR-NEXT</span>
+          </div>
+          <div class="card-body">
+            <h3>Программируемые белки для адресной терапии</h3>
+            <p>Алгоритмы молекулярного моделирования позволили создать ферменты, распознающие повреждённые клетки.</p>
+            <div class="card-footer">
+              <span class="mono">8 мин чтения</span>
+              <a href="article.html?id=bio" class="card-link">Открыть →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover ai">
+            <span class="badge">ИСКУССТВЕННЫЙ ИНТЕЛЛЕКТ</span>
+            <span class="mono">NEURO-LAB</span>
+          </div>
+          <div class="card-body">
+            <h3>Нейроморфные чипы: вычисления по принципу мозга</h3>
+            <p>Новое поколение процессоров снижает энергопотребление моделей машинного обучения в десятки раз.</p>
+            <div class="card-footer">
+              <span class="mono">5 мин чтения</span>
+              <a href="article.html?id=ai" class="card-link">Открыть →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--surface-alt);">
+    <div class="container grid-2" style="align-items:center;">
+      <div>
+        <span class="mono" style="color:var(--primary);">НАУЧНЫЙ ДАЙДЖЕСТ</span>
+        <h2 style="margin:8px 0 14px;">Раз в неделю — главные открытия без информационного шума</h2>
+        <p style="color:var(--text-muted);">Подпишитесь на подборку проверенных публикаций из рецензируемых научных журналов и технологических лабораторий мира.</p>
+      </div>
+
+      <form class="form-card js-form">
+        <div class="form-group">
+          <label for="subEmail">Ваш e-mail</label>
+          <input type="email" id="subEmail" class="form-control" placeholder="student@university.kz" required />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Подписаться на дайджест</button>
+        <div class="alert-success">Вы успешно подписались на научный дайджест Science World!</div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">SW</span>
+        <span>Science World</span>
+      </a>
+      <p class="mono">© 2026 Science World • Посетителей: <span class="js-visitor-count">1 280</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

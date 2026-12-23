@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Открытия и статьи — Science World</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">SW</span>
+        <span>Science World</span>
+      </a>
+      <button class="burger" id="burgerBtn" aria-label="Меню">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="articles.html" class="active">Открытия</a></li>
+        <li><a href="article.html">Статья номера</a></li>
+        <li><a href="technologies.html">Технологии</a></li>
+        <li><a href="about.html">О проекте</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="mono" style="color:var(--primary);">БАЗА ЗНАНИЙ</span>
+          <h1>Научные открытия и исследования</h1>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-group">
+          <button class="filter-btn active" data-filter="all">Все темы</button>
+          <button class="filter-btn" data-filter="space">Космос</button>
+          <button class="filter-btn" data-filter="biotech">Биотех</button>
+          <button class="filter-btn" data-filter="ai">ИИ и IT</button>
+          <button class="filter-btn" data-filter="physics">Физика</button>
+        </div>
+        <input type="text" id="articleSearch" class="search-input" placeholder="Поиск по заголовку или теме..." />
+      </div>
+
+      <div class="grid-3">
+        <article class="card" data-category="space">
+          <div class="card-cover space">
+            <span class="badge">КОСМОС</span>
+            <span class="mono">ASTRA-01</span>
+          </div>
+          <div class="card-body">
+            <h3>Картографирование тёмной материи в скоплениях галактик</h3>
+            <p>Гравитационное линзирование помогло построить самую точную карту распределения невидимой массы во Вселенной.</p>
+            <div class="card-footer">
+              <span class="mono">7 мин чтения</span>
+              <a href="article.html?id=space" class="card-link">Читать →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="biotech">
+          <div class="card-cover bio">
+            <span class="badge">БИОТЕХ</span>
+            <span class="mono">GENOME-24</span>
+          </div>
+          <div class="card-body">
+            <h3>Синтетическая биология: бактерии, перерабатывающие пластик</h3>
+            <p>Модифицированные микроорганизмы расщепляют полиэтилентерефталат до безопасных компонентов за 48 часов.</p>
+            <div class="card-footer">
+              <span class="mono">6 мин чтения</span>
+              <a href="article.html?id=bio" class="card-link">Читать →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="ai">
+          <div class="card-cover ai">
+            <span class="badge">ИИ И IT</span>
+            <span class="mono">MODEL-X</span>
+          </div>
+          <div class="card-body">
+            <h3>Нейроморфные чипы: как компьютеры учатся думать по принципу мозга</h3>
+            <p>Нейроморфные процессоры работают ближе к устройству мозга и снижают энергопотребление при потоковых задачах.</p>
+            <div class="card-footer">
+              <span class="mono">6 мин чтения</span>
+              <a href="article.html?id=ai" class="card-link">Читать →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="physics">
+          <div class="card-cover phys">
+            <span class="badge">ФИЗИКА</span>
+            <span class="mono">PLASMA-9</span>
+          </div>
+          <div class="card-body">
+            <h3>Термоядерный синтез: новый рекорд удержания плазмы</h3>
+            <p>Сверхпроводящие магниты позволили удерживать плазму при температуре свыше 100 миллионов градусов.</p>
+            <div class="card-footer">
+              <span class="mono">9 мин чтения</span>
+              <a href="article.html?id=plasma" class="card-link">Читать →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="space">
+          <div class="card-cover space">
+            <span class="badge">КОСМОС</span>
+            <span class="mono">EUROPA-CLIP</span>
+          </div>
+          <div class="card-body">
+            <h3>Подлёдный океан Европы: подготовка к анализу гейзеров</h3>
+            <p>Исследователи моделируют состав выбросов ледяного спутника Юпитера для поиска биомаркеров.</p>
+            <div class="card-footer">
+              <span class="mono">6 мин чтения</span>
+              <a href="article.html?id=europa" class="card-link">Читать →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="physics">
+          <div class="card-cover ai">
+            <span class="badge">ФИЗИКА</span>
+            <span class="mono">QUBIT-128</span>
+          </div>
+          <div class="card-body">
+            <h3>Квантовая коррекция ошибок на логических кубитах</h3>
+            <p>Эксперимент доказал возможность снижения уровня шума при масштабировании квантовых процессоров.</p>
+            <div class="card-footer">
+              <span class="mono">8 мин чтения</span>
+              <a href="article.html?id=qubit" class="card-link">Читать →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p id="emptyState" style="display:none; text-align:center; padding:40px; color:var(--text-muted);">
+        По вашему запросу публикаций не найдено. Попробуйте изменить фильтр или поисковый запрос.
+      </p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">SW</span>
+        <span>Science World</span>
+      </a>
+      <p class="mono">© 2026 Science World • Посетителей: <span class="js-visitor-count">1 280</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

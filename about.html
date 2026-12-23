@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>О проекте — Science World</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">SW</span>
+        <span>Science World</span>
+      </a>
+      <button class="burger" id="burgerBtn" aria-label="Меню">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="articles.html">Открытия</a></li>
+        <li><a href="article.html">Статья номера</a></li>
+        <li><a href="technologies.html">Технологии</a></li>
+        <li><a href="about.html" class="active">О проекте</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container grid-2" style="align-items:start;">
+      <div>
+        <span class="mono" style="color:var(--primary);">О ПОРТАЛЕ SCIENCE WORLD</span>
+        <h1 style="margin:10px 0 16px;">Делаем науку понятной и визуально доступной</h1>
+        <p style="color:var(--text-muted); margin-bottom:16px;"><strong>Science World</strong> — научно-познавательный веб-портал о научных открытиях, исследованиях и современных технологиях.</p>
+        <p style="color:var(--text-muted); margin-bottom:24px;">Посетителей сайта: <strong class="js-visitor-count" style="color:var(--primary);">1 280</strong>.</p>
+
+        <div class="sidebar-box">
+          <h3 style="margin-bottom:10px;">Принципы подачи материалов</h3>
+          <ul style="padding-left:18px; color:var(--text-muted); display:flex; flex-direction:column; gap:8px;">
+            <li>Понятный язык без потери научного смысла.</li>
+            <li>Удобная навигация по темам, статьям и технологиям.</li>
+            <li>Адаптивный интерфейс для ПК и смартфонов.</li>
+          </ul>
+        </div>
+      </div>
+
+      <form class="form-card js-form">
+        <h2 style="margin-bottom:8px;">Предложить тему или задать вопрос</h2>
+        <p style="color:var(--text-muted); font-size:0.92rem; margin-bottom:20px;">Напишите редакции, о каком открытии или технологии вы хотите прочитать разбор.</p>
+
+        <div class="form-group">
+          <label for="userName">Ваше имя</label>
+          <input type="text" id="userName" class="form-control" placeholder="Например, Айдар" required />
+        </div>
+
+        <div class="form-group">
+          <label for="userTopic">Рубрика</label>
+          <select id="userTopic" class="form-control">
+            <option>Космос и астрофизика</option>
+            <option>Биотехнологии и медицина</option>
+            <option>Искусственный интеллект</option>
+            <option>Физика и энергетика</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="userMsg">Сообщение</label>
+          <textarea id="userMsg" rows="4" class="form-control" placeholder="Опишите идею статьи или вопрос..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;">Отправить в редакцию</button>
+        <div class="alert-success">Спасибо! Ваше сообщение принято редакцией Science World.</div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">SW</span>
+        <span>Science World</span>
+      </a>
+      <p class="mono">© 2026 Science World • Посетителей: <span class="js-visitor-count">1 280</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

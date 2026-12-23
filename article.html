@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Статья — Science World</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-article-id="plasma">
+
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">SW</span>
+        <span>Science World</span>
+      </a>
+      <button class="burger" id="burgerBtn" aria-label="Меню">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="articles.html">Открытия</a></li>
+        <li><a href="article.html" class="active">Статья номера</a></li>
+        <li><a href="technologies.html">Технологии</a></li>
+        <li><a href="about.html">О проекте</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div style="margin-bottom:20px;">
+        <a href="articles.html" class="mono" style="color:var(--primary);">← Вернуться ко всем открытиям</a>
+      </div>
+
+      <div class="article-layout">
+        <article class="article-content">
+          <span class="mono" id="artMeta" style="color:var(--primary);">ФИЗИКА И ЭНЕРГЕТИКА • 1 ДЕКАБРЯ 2026</span>
+          <h1 id="artTitle" style="font-size:2.1rem; margin:10px 0 18px;">Термоядерный синтез: новый рекорд удержания высокотемпературной плазмы</h1>
+          <p id="artLead" style="color:var(--text-muted); font-size:1.05rem;">Современные установки магнитного удержания преодолели критический порог стабильности. Разбираемся, как устроен эксперимент и почему это меняет энергетику будущего.</p>
+
+          <img id="artImg" src="images/plasma.jpg" alt="Иллюстрация исследования" class="article-hero-img" />
+          <p id="artCaption" class="img-caption mono">Визуализация эксперимента • Код: PLASMA-9</p>
+
+          <h2 id="artSub1">Суть исследования</h2>
+          <p id="artP1">Для запуска термоядерной реакции вещество нагревают до состояния плазмы при экстремальных температурах, а удержание обеспечивают мощные магнитные поля.</p>
+          <p id="artP2">Новые алгоритмы управления и сверхпроводящие катушки позволяют дольше сохранять стабильность процесса и снижать тепловые потери.</p>
+
+          <div class="quote-box">
+            <span id="artQuote">«Сочетание точных измерений и современных вычислительных моделей ускоряет переход от лабораторных опытов к практическим решениям».</span>
+            <div id="artQuoteAuthor" class="mono" style="margin-top:8px; font-style:normal; color:var(--text-muted);">— Редакция Science World</div>
+          </div>
+
+          <h2 id="artSub2">Значение для науки и практики</h2>
+          <p id="artP3">Результаты открывают новые возможности для исследований, инженерных разработок и междисциплинарных проектов ближайших лет.</p>
+
+          <!-- Кнопка «Полезный материал» + открывающиеся полезные материалы -->
+          <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px; margin-top:28px; padding-top:20px; border-top:1px solid var(--border);">
+            <button id="likeBtn" class="btn btn-outline">
+              ★ Полезный материал (<span id="likeCount">48</span>)
+            </button>
+            <a href="technologies.html" class="btn btn-primary">Изучить технологии →</a>
+          </div>
+
+          <div id="helpfulPanel" class="helpful-panel">
+            <strong>Полезные материалы по теме статьи:</strong>
+            <ul class="helpful-list">
+              <li><a href="article.html?id=space">→ Статья: Атмосфера экзопланет — новые спектральные данные</a></li>
+              <li><a href="article.html?id=bio">→ Статья: Программируемые белки для адресной терапии</a></li>
+              <li><a href="article.html?id=ai">→ Статья: Нейроморфные чипы — вычисления по принципу мозга</a></li>
+              <li><a href="technologies.html">→ Карта технологий и глоссарий научных терминов</a></li>
+            </ul>
+          </div>
+
+          <!-- Живые комментарии -->
+          <div class="comments-section">
+            <h2 style="margin-top:0;">Комментарии читателей</h2>
+            <div id="commentsList"></div>
+
+            <form id="commentForm" class="form-card" style="margin-top:18px; background:var(--surface-alt);">
+              <div class="form-group">
+                <label for="commentAuthor">Ваше имя</label>
+                <input type="text" id="commentAuthor" class="form-control" placeholder="Например, Мадина" required />
+              </div>
+              <div class="form-group">
+                <label for="commentText">Комментарий</label>
+                <textarea id="commentText" rows="3" class="form-control" placeholder="Напишите своё мнение о статье..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Добавить комментарий</button>
+              <div class="alert-success">Комментарий опубликован!</div>
+            </form>
+          </div>
+        </article>
+
+        <aside>
+          <div class="sidebar-box">
+            <span class="mono" style="color:var(--primary);">КЛЮЧЕВЫЕ ЦИФРЫ</span>
+            <h3 style="margin:8px 0 14px;">Паспорт исследования</h3>
+            <p id="fact1" class="mono" style="margin-bottom:8px;">Температура: 100 млн °C</p>
+            <p id="fact2" class="mono" style="margin-bottom:8px;">Длительность: 420 сек</p>
+            <p id="fact3" class="mono">Эффективность: +34%</p>
+          </div>
+
+          <div class="sidebar-box">
+            <span class="mono" style="color:var(--primary);">СТАТИСТИКА ПОРТАЛА</span>
+            <h3 style="margin:8px 0 10px;">Посетителей на сайте</h3>
+            <strong class="js-visitor-count" style="font-size:1.5rem; font-family:'Space Grotesk',sans-serif; color:var(--primary);">1 280</strong>
+          </div>
+
+          <div class="sidebar-box">
+            <h3 style="margin-bottom:12px;">Другие статьи</h3>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:12px;">
+              <li><a href="article.html?id=space" class="card-link">→ Атмосфера экзопланет (Космос)</a></li>
+              <li><a href="article.html?id=bio" class="card-link">→ Программируемые белки (Биотех)</a></li>
+              <li><a href="article.html?id=ai" class="card-link">→ Нейроморфные чипы (ИИ)</a></li>
+              <li><a href="article.html?id=plasma" class="card-link">→ Термоядерный синтез (Физика)</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">SW</span>
+        <span>Science World</span>
+      </a>
+      <p class="mono">© 2026 Science World • Посетителей: <span class="js-visitor-count">1 280</span></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const articlesData = {
+        space: {
+          meta: 'КОСМОС И АСТРОФИЗИКА • 4 ДЕКАБРЯ 2026',
+          title: 'Атмосфера экзопланет: новые спектральные данные',
+          lead: 'Орбитальные наблюдения позволили точнее изучить состав верхних слоёв атмосферы далёких планет и оценить условия их формирования.',
+          img: 'images/space.jpg',
+          caption: 'Спектральный анализ экзопланет • Код: JWST-2026',
+          sub1: 'Как исследуют атмосферы далёких миров',
+          p1: 'Когда экзопланета проходит на фоне своей звезды, часть звёздного света проходит сквозь её атмосферу. Разлагая этот свет в спектр, астрономы определяют химические элементы и молекулы.',
+          p2: 'Новые данные помогают понять, как формируются газовые и каменистые планеты и какие процессы управляют их климатом.',
+          quote: '«Каждый новый спектр экзопланеты — это окно в историю формирования других планетных систем за пределами Солнечной системы».',
+          author: '— Астрофизический обзор Science World',
+          sub2: 'Зачем это нужно астрономам',
+          p3: 'Сравнение разных типов экзопланет помогает уточнить модели эволюции планет и выделить наиболее перспективные объекты для будущих наблюдений.',
+          f1: 'Дистанция: 120 св. лет',
+          f2: 'Метод: транзитная спектроскопия',
+          f3: 'Статус: анализ данных'
+        },
+        europa: {
+          meta: 'КОСМОС И ПЛАНЕТОЛОГИЯ • 3 ДЕКАБРЯ 2026',
+          title: 'Подлёдный океан Европы: подготовка к анализу гейзеров',
+          lead: 'Ледяной спутник Юпитера скрывает под ледяной корой глобальный океан — одну из самых интригующих целей планетологии.',
+          img: 'images/space.jpg',
+          caption: 'Исследование ледяных спутников • Код: EUROPA-CLIP',
+          sub1: 'Океан под толщей льда',
+          p1: 'Приливное воздействие Юпитера разогревает недра Европы, поддерживая жидкую воду под ледяной оболочкой толщиной в десятки километров.',
+          p2: 'Выбросы водяного пара и частиц дают учёным шанс изучить состав океана без бурения глубокого льда.',
+          quote: '«Изучение ледяных спутников расширяет наше представление о том, где во Вселенной может существовать жидкая вода».',
+          author: '— Космическая рубрика Science World',
+          sub2: 'Перспективы миссий',
+          p3: 'Современные приборы позволяют заранее моделировать состав шлейфов и готовить методики точного дистанционного анализа.',
+          f1: 'Объект: спутник Европы',
+          f2: 'Среда: подлёдный океан',
+          f3: 'Фокус: состав выбросов'
+        },
+        bio: {
+          meta: 'БИОТЕХНОЛОГИИ И МЕДИЦИНА • 2 ДЕКАБРЯ 2026',
+          title: 'Программируемые белки для адресной терапии',
+          lead: 'Современные методы молекулярного моделирования позволяют проектировать белки с заданными свойствами для точного воздействия на клетки.',
+          img: 'images/bio.jpg',
+          caption: 'Молекулярное моделирование и биоинженерия • Код: CRISPR-NEXT',
+          sub1: 'От случайного поиска к дизайну молекул',
+          p1: 'Раньше поиск новых биологически активных молекул занимал годы перебора. Сегодня вычислительные алгоритмы помогают предсказывать форму и поведение белковых структур.',
+          p2: 'Это позволяет создавать более точные инструменты доставки и снижать нежелательные побочные эффекты.',
+          quote: '«Программируемый дизайн белков превращает молекулярную биологию в точную инженерную дисциплину».',
+          author: '— Биотех-раздел Science World',
+          sub2: 'Практическое значение',
+          p3: 'Технология ускоряет лабораторные исследования и помогает разрабатывать более таргетированные решения в медицине и биохимии.',
+          f1: 'Направление: дизайн белков',
+          f2: 'Подход: вычислительное моделирование',
+          f3: 'Цель: адресность действия'
+        },
+        ai: {
+          meta: 'ИСКУССТВЕННЫЙ ИНТЕЛЛЕКТ И IT • 1 ДЕКАБРЯ 2026',
+          title: 'Нейроморфные чипы: как компьютеры учатся думать по принципу мозга',
+          lead: 'Классическая архитектура процессоров тратит много энергии на пересылку данных между памятью и вычислительными блоками. Нейроморфные чипы совмещают эти процессы.',
+          img: 'images/ai.jpg',
+          caption: 'Нейроморфная архитектура и спайковые сети • Код: NEURO-LAB',
+          sub1: 'В чём отличие от обычных процессоров',
+          p1: 'В нейроморфных системах искусственные нейроны обмениваются короткими импульсами — спайками — только при наступлении события, экономя энергию в простое.',
+          p2: 'Хранение параметров связей прямо в узлах снижает затраты на перенос данных и ускоряет реакцию на потоковые сигналы.',
+          quote: '«Настоящий выигрыш нейроморфных систем проявляется там, где критичны скорость реакции и низкое энергопотребление на самом устройстве».',
+          author: '— Редакция Science World',
+          sub2: 'Где это применяют',
+          p3: 'Такие решения подходят для умных датчиков, автономной робототехники и анализа непрерывных сигналов в реальном времени.',
+          f1: 'Принцип: импульсные сети',
+          f2: 'Плюс: низкое энергопотребление',
+          f3: 'Сфера: датчики и роботы'
+        },
+        qubit: {
+          meta: 'ФИЗИКА И КВАНТОВЫЕ ТЕХНОЛОГИИ • 30 НОЯБРЯ 2026',
+          title: 'Квантовая коррекция ошибок на логических кубитах',
+          lead: 'Квантовые системы чувствительны к шумам окружающей среды. Методы коррекции ошибок позволяют объединять физические кубиты в более надёжные логические.',
+          img: 'images/ai.jpg',
+          caption: 'Квантовые вычисления и коррекция ошибок • Код: QUBIT-128',
+          sub1: 'Почему шумы — главный вызов',
+          p1: 'Квантовые состояния хрупки, поэтому любые внешние помехи могут исказить вычисления раньше, чем завершится алгоритм.',
+          p2: 'Коды коррекции ошибок распределяют информацию по группе кубитов, позволяя выявлять и исправлять сбои без разрушения логического состояния.',
+          quote: '«Надёжная коррекция ошибок — ключевой шаг к масштабированию квантовых вычислений».' ,
+          author: '— Физический обзор Science World',
+          sub2: 'Куда движется область',
+          p3: 'Учёные совершенствуют архитектуры процессоров и алгоритмы декодирования, чтобы снижать накладные расходы на каждый логический кубит.',
+          f1: 'Тема: коррекция ошибок',
+          f2: 'Единица: логический кубит',
+          f3: 'Фокус: устойчивость к шуму'
+        },
+        plasma: {
+          meta: 'ФИЗИКА И ЭНЕРГЕТИКА • 1 ДЕКАБРЯ 2026',
+          title: 'Термоядерный синтез: новый рекорд удержания высокотемпературной плазмы',
+          lead: 'Современные установки магнитного удержания преодолели критический порог стабильности. Разбираемся, как устроен эксперимент и почему это меняет энергетику будущего.',
+          img: 'images/plasma.jpg',
+          caption: 'Визуализация плазменного шнура в токамаке • Код: PLASMA-9',
+          sub1: 'Почему удержать плазму так сложно',
+          p1: 'Для реакции слияния лёгких ядер вещество нагревают до экстремальных температур, а от стенок камеры его удерживает мощное магнитное поле.',
+          p2: 'Инженеры используют сверхпроводящие магниты и системы быстрого управления, чтобы гасить нестабильности плазмы.',
+          quote: '«Точный контроль магнитных полей и параметров плазмы — основа надёжной работы термоядерных установок нового поколения».',
+          author: '— Физический обзор Science World',
+          sub2: 'Что дальше',
+          p3: 'Следующие этапы связаны с увеличением длительности удержания, тестированием материалов и отработкой инженерных систем.',
+          f1: 'Температура: 100 млн °C',
+          f2: 'Длительность: 420 сек',
+          f3: 'Эффективность: +34%'
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id') || 'plasma';
+      const item = articlesData[id] || articlesData.plasma;
+
+      document.body.dataset.articleId = id;
+      document.title = item.title + ' — Science World';
+      document.getElementById('artMeta').textContent = item.meta;
+      document.getElementById('artTitle').textContent = item.title;
+      document.getElementById('artLead').textContent = item.lead;
+      document.getElementById('artImg').src = item.img;
+      document.getElementById('artImg').alt = item.title;
+      document.getElementById('artCaption').textContent = item.caption;
+      document.getElementById('artSub1').textContent = item.sub1;
+      document.getElementById('artP1').textContent = item.p1;
+      document.getElementById('artP2').textContent = item.p2;
+      document.getElementById('artQuote').textContent = item.quote;
+      document.getElementById('artQuoteAuthor').textContent = item.author;
+      document.getElementById('artSub2').textContent = item.sub2;
+      document.getElementById('artP3').textContent = item.p3;
+      document.getElementById('fact1').textContent = item.f1;
+      document.getElementById('fact2').textContent = item.f2;
+      document.getElementById('fact3').textContent = item.f3;
+    })();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

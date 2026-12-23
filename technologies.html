@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Технологии и инновации — Science World</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">SW</span>
+        <span>Science World</span>
+      </a>
+      <button class="burger" id="burgerBtn" aria-label="Меню">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="articles.html">Открытия</a></li>
+        <li><a href="article.html">Статья номера</a></li>
+        <li><a href="technologies.html" class="active">Технологии</a></li>
+        <li><a href="about.html">О проекте</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="mono" style="color:var(--primary);">ИНТЕРАКТИВНЫЙ ОБЗОР</span>
+          <h1>Технологии следующего десятилетия</h1>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="filter-btn active" data-tab="tab-quantum">01. Квантовые и нейросистемы</button>
+        <button class="filter-btn" data-tab="tab-bio">02. Биоинженерия</button>
+        <button class="filter-btn" data-tab="tab-space">03. Космические аппараты</button>
+      </div>
+
+      <div id="tab-quantum" class="tab-panel active">
+        <img src="images/ai.jpg" alt="Нейроморфные и квантовые процессоры" class="tab-banner" />
+        <span class="mono" style="color:var(--primary);">ГОРИЗОНТ ВНЕДРЕНИЯ: 2026–2032</span>
+        <h2 style="margin:8px 0 12px;">Квантовые вычисления и нейроморфная архитектура</h2>
+        <p style="color:var(--text-muted); margin-bottom:16px;">Квантовые и нейроморфные процессоры решают задачи оптимизации, моделирования молекул и защиты данных.</p>
+        <div class="grid-2">
+          <div class="sidebar-box" style="margin:0;">
+            <h4>Квантовое распределение ключей</h4>
+            <p style="color:var(--text-muted); font-size:0.92rem;">Передача ключей шифрования по оптоволокну и спутниковым каналам.</p>
+          </div>
+          <div class="sidebar-box" style="margin:0;">
+            <h4>Моделирование материалов</h4>
+            <p style="color:var(--text-muted); font-size:0.92rem;">Расчёт свойств новых соединений и накопителей энергии.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-bio" class="tab-panel">
+        <img src="images/bio.jpg" alt="Биотехнологическая лаборатория" class="tab-banner" />
+        <span class="mono" style="color:var(--accent);">ГОРИЗОНТ ВНЕДРЕНИЯ: 2026–2030</span>
+        <h2 style="margin:8px 0 12px;">Персонализированная медицина и биоинженерия</h2>
+        <p style="color:var(--text-muted); margin-bottom:16px;">Молекулярное моделирование и биотехнологии помогают создавать более точные решения для медицины и экологии.</p>
+        <div class="grid-2">
+          <div class="sidebar-box" style="margin:0;">
+            <h4>Программируемые молекулы</h4>
+            <p style="color:var(--text-muted); font-size:0.92rem;">Разработка структур с заданной биологической функцией.</p>
+          </div>
+          <div class="sidebar-box" style="margin:0;">
+            <h4>Органы-на-чипе</h4>
+            <p style="color:var(--text-muted); font-size:0.92rem;">Микрофлюидные модели тканей для безопасного тестирования.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-space" class="tab-panel">
+        <img src="images/space.jpg" alt="Исследование экзопланет и дальнего космоса" class="tab-banner" />
+        <span class="mono" style="color:var(--primary);">ГОРИЗОНТ ВНЕДРЕНИЯ: 2027–2035</span>
+        <h2 style="margin:8px 0 12px;">Космические телескопы и аппараты</h2>
+        <p style="color:var(--text-muted); margin-bottom:16px;">Новые приборы и миссии расширяют знания об экзопланетах, звёздах и малых телах Солнечной системы.</p>
+        <div class="grid-2">
+          <div class="sidebar-box" style="margin:0;">
+            <h4>Спектроскопия атмосфер</h4>
+            <p style="color:var(--text-muted); font-size:0.92rem;">Анализ химического состава атмосфер планет за пределами нашей системы.</p>
+          </div>
+          <div class="sidebar-box" style="margin:0;">
+            <h4>Автоматические миссии</h4>
+            <p style="color:var(--text-muted); font-size:0.92rem;">Исследование планет и их спутников с помощью научных зондов.</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:48px;">
+        <h2 style="margin-bottom:18px;">Краткий глоссарий портала</h2>
+
+        <div class="accordion-item open">
+          <button class="accordion-header">
+            <span>Что такое кубит и чем он отличается от бита?</span>
+            <span>+</span>
+          </button>
+          <div class="accordion-body">
+            Классический бит принимает значение 0 или 1. Кубит благодаря суперпозиции может находиться в комбинации состояний, что используется в квантовых алгоритмах.
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>Как работает гравитационное линзирование?</span>
+            <span>+</span>
+          </button>
+          <div class="accordion-body">
+            Массивные объекты искривляют пространство-время вокруг себя и усиливают свет более далёких космических источников.
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <span>Что называют нейроморфными вычислениями?</span>
+            <span>+</span>
+          </button>
+          <div class="accordion-body">
+            Архитектура микросхем, в которой обработка сигналов и хранение параметров связей объединены по аналогии с биологическими нейросетями.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">SW</span>
+        <span>Science World</span>
+      </a>
+      <p class="mono">© 2026 Science World • Посетителей: <span class="js-visitor-count">1 280</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
